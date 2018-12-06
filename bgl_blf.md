@@ -14,5 +14,10 @@ You want to draw stuff. We could start with drawing 3d lines in the viewport wit
 
 _TextEditor -> Templates -> Python -> 3dView Modal Draw_
 
+## Fragment Shaders
+
+in Blender 2.80, bgl is modernized to use openGL 3+. In effect we lost "immediate mode", which means no more glBegin/End. On the other hand we get Vertex Buffer Objects and Fragment shaders. We also lose dashed lines (not a big deal for some..)
+
+I'm experimenting in Sverchok for b28 with fragment shaders. Here some snippets [fragment shader](Fragment_Shader)
 
 
