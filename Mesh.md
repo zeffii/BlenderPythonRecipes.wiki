@@ -6,7 +6,7 @@ There are two ways to create `Mesh` data.
 - The other grows the mesh in place by adding _vertex coordinates_ and _edge / face indices_ sequentially.
 
 Both methods have strengths and weaknesses, picking which to use depends largely on what you're doing. 
-- Are you create a mesh from scratch?
+- Are you creating a mesh from scratch?
 - Are you updating and existing mesh (possibly with new additional geometry)
 - Are you purely updating vertex locations of an existing mesh.
 - ..etc,..
