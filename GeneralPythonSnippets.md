@@ -178,7 +178,17 @@ print(list_a, list_b)
 ```
 In the above snippet we treat the `test_list` like a reference, each time `mutate_incoming` is called it appends new data to the nested list (` [[],[]] `) that the symbol `test_list` represents. This allows for concise zips, abstracting away the .append operation that would be otherwise needed.
 
-unfinished.
+### for-loop.
+
+```python
+for item in list_of_items:
+    print(item)
+```
+advanced needs.. (from hettinger's twitter feed)
+```python
+min(random() for i in range(10_000))     # 1.03 msec per loop
+min(random() for _ in repeat(None, 10_000))     # 841 usec per loop
+```
 
 ### Classes
 
