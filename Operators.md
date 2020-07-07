@@ -148,7 +148,7 @@ The ui code to set the operator would then look like
 You might not want to hardcode param1 and param2 (but sometimes that's exactly what you want). For dynamic properties accessed via a Panel you need to register them as scene properties
 
 ```python
-    scn = bpy.contex.scene
+    scn = bpy.context.scene
     callback = "wm.some_reusable_op"
     ...
     ...
