@@ -129,7 +129,7 @@ class SomeReusableOperator(bpy.types.Operator):
 
     def execute(self, context):
         if self.fn_name == 'function_five':
-            function_five(param1, param2)
+            function_five(self.param1, self.param2)
         else:
             exec(self.fn_name + '()')
         return {'FINISHED'}
