@@ -83,13 +83,19 @@ def driver_delta_to_RED(frame):
     x = fcurve[0].evaluate(frame-1)
     y = fcurve[1].evaluate(frame-1)
     z = fcurve[2].evaluate(frame-1)
+    
+    x1 = fcurve[0].evaluate(frame)
+    y1 = fcurve[1].evaluate(frame)
+    z1 = fcurve[2].evaluate(frame)
 
     # may want to find the top speed first, and normalize
     # this value using that information
-    delta = (current_xyz - Vector((x, y, z))).length
+    delta = (Vector((x1, y1, z1)) - Vector((x, y, z))).length
+    
+    print("delta is", delta)
 
     nodes = bpy.data.materials[0].node_tree.nodes
-    nodes[1].inputs[0].default_value = (delta, 0, 0, 1.0)
+    nodes[0].inputs[0].default_value = (delta, 0, 0, 1.0)
 
     # the return value is of no relevance and can be static.
     return 0.0
